@@ -1,0 +1,1 @@
+Guidelines and Policies for normal team operations
